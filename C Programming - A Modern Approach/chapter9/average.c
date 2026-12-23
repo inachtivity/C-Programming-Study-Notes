@@ -1,9 +1,6 @@
 #include <stdio.h>
 
-double average (double a , double b)
-{
-    return (a + b) / 2;
-}
+double average (double a , double b);
 
 int main(void)
 {
@@ -17,4 +14,9 @@ int main(void)
     printf("Average of %g and %g: %g\n", x, z, average(x, z));
 
     return 0;
+}
+
+double average (double a , double b)
+{
+    return (a + b) / 2;
 }
